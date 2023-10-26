@@ -435,6 +435,18 @@ lang/
 
 ## FAQ
 
+### Is Undergrown open source?
+
+Short answer: No.
+
+### Can I mod Undergrown?
+
+Short answer: Yes.
+
+### Is there a discord server?
+
+Yes feel free to join the discord server: [https://discord.gg/3Mmw3GmzUz](https://discord.gg/3Mmw3GmzUz).
+
 ### How do I create a new item?
 
 * [how to create a new item](#how-to-create-a-new-item)
