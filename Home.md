@@ -433,7 +433,7 @@ lang/
 ```
 
 
-## FAQ
+## FAQ (not really frequently asked questions, but questions I think people might ask) so QITPMA
 
 ### Is Undergrown open source?
 
@@ -446,6 +446,76 @@ Short answer: Yes.
 ### Is there a discord server?
 
 Yes feel free to join the discord server: [https://discord.gg/3Mmw3GmzUz](https://discord.gg/3Mmw3GmzUz).
+
+### Am I allowed to make videos of Undergrown?
+
+Yes, you are allowed to make videos of Undergrown.
+
+### Am I allowed to monetize videos of Undergrown?
+
+Yes, you are allowed to monetize videos of Undergrown.
+
+### Am I allowed to monetize mods of Undergrown?
+
+Yes, you are allowed to monetize mods of Undergrown.
+
+### Am I allowed to stream Undergrown?
+
+Yes, you are allowed to stream Undergrown.
+
+### Can I share mods of Undergrown?
+
+Yes, you are allowed to share mods of Undergrown.
+
+### Can I share mods of Undergrown on other websites?
+
+Yes, you are allowed to share mods of Undergrown on other websites.
+
+### Can I share mods of Undergrown on steam workshop?
+
+Yes, you are allowed to share mods of Undergrown on steam workshop.
+
+### Can I share mods of Undergrown on github?
+
+Yes, you are allowed to share mods of Undergrown on github.
+
+### Can I create a modpack of Undergrown?
+
+Yes, you are allowed to create a modpack of Undergrown.
+see [How to create a modpack](#how-to-create-a-modpack)
+
+### Can I create a modpack of Undergrown and monetize it?
+
+Probably? That sounds hard, go ahead.
+
+### Can I create a modpack of Undergrown and share it?
+
+Yes, you are allowed to create a modpack of Undergrown and share it.
+
+### Can I create a modpack of Undergrown and share it on other websites?
+
+YES
+
+### Can I use the Undergrown logo in my mod?
+
+Yes, you are allowed to use the Undergrown logo in your mod.
+
+### Why is there no item stack limit?
+
+Because I don't want there to be one.
+
+### Can I add another layer to the tiles?
+
+No, that would require a rewrite of the entire tile engine at the moment.
+
+### Can we goto the surface?
+
+No, the surface is doesn't exist. (spoilers)
+
+### Are there any plans to add multiplayer?
+
+It's already in the game.
+
 
 ### How do I create a new item?
 
