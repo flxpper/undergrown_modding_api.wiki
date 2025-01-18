@@ -459,6 +459,34 @@ Yes, you are allowed to monetize videos of Undergrown.
 
 Yes, you are allowed to monetize mods of Undergrown.
 
+But please be considerate to the modding community
+for example, if you make a massively popular mod
+maybe go the donation route instead of pay-walling
+obviously I cannot stop you, but pay-walling community content outright
+seems to have some weird moral related issues with it
+
+so here are some model ideas
+donation-based:
+ the worst, cause it's hard to get people to donate (probably)
+
+paywall content - a few versions behind:
+ likely much easier to make money with, and you can give a "until its free" timeline
+ to people that are less fortunate
+
+also I think technically at the moment, I can't really create a way on Steam Workshop that
+would make it possible for people to outright have to buy mods
+
+so the other solution is obviously limited features, and demo mods
+but, I feel like if anyone did that route, getting reported for improper tagging
+ like naming it "demo content / paid content", whatever it might be in the future
+would be granted
+
+not that I can prevent it completely
+but having the top 10 most popular mods, a 10 minute demo mod experience,
+would kinda ruin the modding idea
+
+new idea (I will just remove popularity, cool, nice, no incentives anymore, hehe)
+
 ### Am I allowed to stream Undergrown?
 
 Yes, you are allowed to stream Undergrown.
@@ -504,13 +532,13 @@ Yes, you are allowed to use the Undergrown logo in your mod.
 
 Because I don't want there to be one.
 
-### Can I add another layer to the tiles?
+### Can I add another world / dimension?
 
-No, that would require a rewrite of the entire tile engine at the moment.
+YES
 
 ### Can we goto the surface?
 
-No, the surface is doesn't exist. (spoilers)
+Spoilerrrrrssss (maybe)
 
 ### Are there any plans to add multiplayer?
 
